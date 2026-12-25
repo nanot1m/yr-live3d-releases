@@ -1,10 +1,12 @@
-# Live 3D · v0.3.0 public beta
+# Live 3D · v0.4.0 public beta
 
 **EA has not endorsed and does not support this product.**
 
 A free, unofficial 3D graphics mod for **Yuri’s Revenge 1.001 on Steam**. Rotate the camera, zoom from ground detail to a battlefield overview and watch the light change as the match unfolds. The original game still controls movement, combat, AI, pathfinding and the economy.
 
-**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.3.0/YR-Live3D-Setup.exe)** · [Release notes and checksums](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.3.0) · [Watch the DX12 preview](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.3.0/Live3D-030.mp4)
+**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.0/YR-Live3D-Setup.exe)** · [Release notes and checksum](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.4.0) · [Watch the v0.3.0 DX12 preview](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.3.0/Live3D-030.mp4)
+
+**New in v0.4.0** · Winter maps keep their snow cover, both factions use animated dogs built into the renderer, and grass bends under vehicles and nearby blasts. Bridges show progressive damage and repair. Chrono Legionnaires and Mirage Tanks have updated combat effects.
 
 | Tesla reactor | Winter patrol |
 | --- | --- |
@@ -34,7 +36,7 @@ Choose an empty destination outside Steam. For unattended installs, `/quiet` ski
 
 ## Check a different edition
 
-**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.3.0.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
+**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.4.0.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
 
 1. Open Setup. If needed, use **Choose a different game folder** and select the directory containing `gamemd.exe`.
 2. Expand **Review diagnostics** to see the result and any missing files. Choose **Compatibility report** to save a text file without installing or launching the game. Unverified builds only have diagnostic and folder selection options.
@@ -68,6 +70,8 @@ Close the game. Download the installer for the desired version and run it again 
 To uninstall, first back up the `.SAV` files you want from the mod’s `Game` subfolder. Remove the separate Live 3D installation folder and its desktop shortcut. Your Steam installation remains available.
 
 ## Troubleshooting
+
+- **Test startup without opening the game** — Run `.\Live3D.exe --check` from the installation folder with the game closed. Look for `PASS` in `startup-check.log`. This checks the native reader, model index and renderer interface.
 
 - **Check installed files** — Open the same version of Setup and select **Verify installed files**. For unattended checks use `/quiet /verify /dir "D:\Games\Live3D"` with your actual folder. Exit code 4 means files are missing, different or unreadable. Use **Install or update Live 3D** to repair them. Code 2 means the check could not complete.
 - **Startup errors** — Check for a local `Live3D-fault-*.txt` file in the mod folder. It records the error code, stage and last tick when available. No reports are sent automatically. If Windows short paths are unavailable, try a short destination with only English letters such as `D:\Games\Live3D`.
