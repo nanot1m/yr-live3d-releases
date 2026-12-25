@@ -22,13 +22,31 @@ The installer and mod run natively. No Python, Godot, compiler or separate model
 2. Run the installer and check the detected Steam folder. Setup verifies the supported game executables and creates a separate copy in `%LOCALAPPDATA%\YR Live 3D`. The game files come from your own Steam library. Setup leaves that library unchanged.
 3. Launch **Yuri's Revenge Live 3D** from the desktop or open `Live3D.exe` in the installation folder. Choose **Single Player → Skirmish**. The original main menu and sidebar remain in use. The 3D view starts when a map loads.
 
-If Steam detection fails, browse to the folder containing `gamemd.exe`. You can also specify both paths in PowerShell.
+If Steam detection fails, select the folder containing `gamemd.exe`. The older `/steam` flag is still accepted as an alias for `/game`. You can also specify both paths in PowerShell.
 
 ```powershell
-.\YR-Live3D-Setup.exe /steam "D:\SteamLibrary\steamapps\common\Command & Conquer Red Alert II" /dir "D:\Games\YR Live 3D"
+.\YR-Live3D-Setup.exe /game "D:\SteamLibrary\steamapps\common\Command & Conquer Red Alert II" /dir "D:\Games\YR Live 3D"
 ```
 
 Choose an empty destination outside Steam. For unattended installs, `/quiet` skips confirmation and launch prompts and `/nolink` skips the desktop shortcut.
+
+## Check a different edition
+
+**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.2.0.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
+
+1. Open Setup. If needed, use **Choose a different game folder** and select the directory containing `gamemd.exe`.
+2. Expand **Review diagnostics** to see the result and any missing files. Choose **Compatibility report** to save a text file without installing or launching the game. Unverified builds only have diagnostic and folder selection options.
+3. Find the file in `%LOCALAPPDATA%\YR Live 3D Reports`. To help verify another edition, review the file and optionally [submit a compatibility report](https://github.com/nanot1m/yr-live3d-releases/issues/new?template=compatibility.md) with the edition name.
+
+Reports contain the result, build hints, known executable names, versions, sizes and SHA-256 hashes when available, and required file checks. They exclude installation paths, account names, settings and saves. Nothing is uploaded automatically. GitHub issues are public.
+
+To check a folder from PowerShell, use the following command. Omit `/report` for the default location or choose a **new** .txt file outside the game folder.
+
+```powershell
+.\YR-Live3D-Setup.exe /quiet /diagnose /game "D:\Games\RA2" /report "$env:TEMP\yr-compatibility.txt"
+```
+
+Setup exits with code `0` for a supported build, `3` for diagnostic only, `2` for an error and `1` for cancellation. To check the mod’s installed copy, run `.\Live3D.exe --diagnose` in the Live 3D installation folder.
 
 ## Camera and display
 
@@ -49,7 +67,7 @@ To uninstall, first back up the `.SAV` files you want from the mod’s `Game` su
 
 ## Troubleshooting
 
-- **Unsupported build** — Verify the installed files in Steam, run Yuri’s Revenge once and close all game instances before retrying.
+- **Unsupported Steam build** — Verify the installed files in Steam, run Yuri’s Revenge once and close all game instances before retrying.
 - **No 3D battlefield** — Launch through the mod shortcut, start an offline match and check the internal resolution in `Game\RA2MD.ini`. Some extra HUD labels are currently in Russian.
 - **Report a problem** — [Open an issue](https://github.com/nanot1m/yr-live3d-releases/issues) with the release version, map, GPU, Windows version and steps to reproduce. Review any excerpts from `Live3D.log` and `DX12.log` for personal details before sharing. Please keep game files and private saves out of public reports.
 
