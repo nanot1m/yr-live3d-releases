@@ -1,8 +1,10 @@
-# Yuri’s Revenge · Live 3D
+# Live 3D · v0.3.0 public beta
+
+**EA has not endorsed and does not support this product.**
 
 A free, unofficial 3D graphics mod for **Yuri’s Revenge 1.001 on Steam**. Rotate the camera, zoom from ground detail to a battlefield overview and watch the light change as the match unfolds. The original game still controls movement, combat, AI, pathfinding and the economy.
 
-**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/latest/download/YR-Live3D-Setup.exe)** · [Release notes and checksums](https://github.com/nanot1m/yr-live3d-releases/releases/latest) · [Watch a six-second destruction demo](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.1.0/Live3D-Destruction.mp4)
+**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.3.0/YR-Live3D-Setup.exe)** · [Release notes and checksums](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.3.0) · [Watch the DX12 preview](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.3.0/Live3D-030.mp4)
 
 | Tesla reactor | Winter patrol |
 | --- | --- |
@@ -20,7 +22,7 @@ The installer and mod run natively. No Python, Godot, compiler or separate model
 
 1. Download `YR-Live3D-Setup.exe` above. This early build is unsigned. To check the download, compare the output of `Get-FileHash .\YR-Live3D-Setup.exe -Algorithm SHA256` in PowerShell with `SHA256SUMS.txt` from the same release.
 2. Run the installer and check the detected Steam folder. Setup verifies the supported game executables and creates a separate copy in `%LOCALAPPDATA%\YR Live 3D`. The game files come from your own Steam library. Setup leaves that library unchanged.
-3. Launch **Yuri's Revenge Live 3D** from the desktop or open `Live3D.exe` in the installation folder. Choose **Single Player → Skirmish**. The original main menu and sidebar remain in use. The 3D view starts when a map loads.
+3. Launch **Yuri's Revenge Live 3D** from the desktop or open `Live3D.exe` in the installation folder. Choose **Single Player → Skirmish** or start a campaign. Only the opening of each campaign has been tested. The original main menu and sidebar remain in use. The 3D view starts when a map loads.
 
 If Steam detection fails, select the folder containing `gamemd.exe`. The older `/steam` flag is still accepted as an alias for `/game`. You can also specify both paths in PowerShell.
 
@@ -32,7 +34,7 @@ Choose an empty destination outside Steam. For unattended installs, `/quiet` ski
 
 ## Check a different edition
 
-**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.2.0.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
+**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.3.0.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
 
 1. Open Setup. If needed, use **Choose a different game folder** and select the directory containing `gamemd.exe`.
 2. Expand **Review diagnostics** to see the result and any missing files. Choose **Compatibility report** to save a text file without installing or launching the game. Unverified builds only have diagnostic and folder selection options.
@@ -57,18 +59,21 @@ Setup exits with code `0` for a supported build, `3` for diagnostic only, `2` fo
 | Rotate | Middle mouse drag |
 | Reset | Home |
 
-Use **Options → Display** for output resolution, window mode, anti-aliasing, weather and time of day. Leave the game’s internal profile at 1920 × 1080, including on 4K monitors. If performance is low, start with MSAA off or 2×.
+Use **Options → Display** for output resolution, window mode, anti-aliasing, weather and time of day. Leave the game’s internal profile at 1920 × 1080, including on 4K monitors. The Low preset disables weather and MSAA. Medium enables automatic weather. High adds 2× MSAA and Ultra uses 4×. Select **Apply → Keep** within 15 seconds. The extra HUD labels default to English. For Russian, set `$env:YR_LANGUAGE='ru'` before launching from PowerShell.
 
 ## Updates and removal
 
-Close the game. Download the latest installer and run it again with the same destination. It preserves saved games and display settings. `Live3D.exe --updates` opens the latest release page in your browser. You can also subscribe to releases under **Watch → Custom → Releases**.
+Close the game. Download the installer for the desired version and run it again with the same destination. It preserves saved games and display settings. `Live3D.exe --updates` opens the latest release page in your browser. You can also subscribe to releases under **Watch → Custom → Releases**.
 
 To uninstall, first back up the `.SAV` files you want from the mod’s `Game` subfolder. Remove the separate Live 3D installation folder and its desktop shortcut. Your Steam installation remains available.
 
 ## Troubleshooting
 
+- **Check installed files** — Open the same version of Setup and select **Verify installed files**. For unattended checks use `/quiet /verify /dir "D:\Games\Live3D"` with your actual folder. Exit code 4 means files are missing, different or unreadable. Use **Install or update Live 3D** to repair them. Code 2 means the check could not complete.
+- **Startup errors** — Check for a local `Live3D-fault-*.txt` file in the mod folder. It records the error code, stage and last tick when available. No reports are sent automatically. If Windows short paths are unavailable, try a short destination with only English letters such as `D:\Games\Live3D`.
+
 - **Unsupported Steam build** — Verify the installed files in Steam, run Yuri’s Revenge once and close all game instances before retrying.
-- **No 3D battlefield** — Launch through the mod shortcut, start an offline match and check the internal resolution in `Game\RA2MD.ini`. Some extra HUD labels are currently in Russian.
+- **No 3D battlefield** — Launch through the mod shortcut, start an offline match and check the internal resolution in `Game\RA2MD.ini`.
 - **Report a problem** — [Open an issue](https://github.com/nanot1m/yr-live3d-releases/issues) with the release version, map, GPU, Windows version and steps to reproduce. Review any excerpts from `Live3D.log` and `DX12.log` for personal details before sharing. Please keep game files and private saves out of public reports.
 
 Live 3D reads the local offline game state to draw the battlefield. This fan project is independent of Electronic Arts. The original game, music and movies are not included. See `Credits.txt` and `LICENSE.cnc-ddraw` in the installation folder for third-party credits and licenses.
