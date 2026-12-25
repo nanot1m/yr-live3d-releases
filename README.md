@@ -1,0 +1,56 @@
+# Yuri’s Revenge · Live 3D
+
+A free, unofficial 3D graphics mod for **Yuri’s Revenge 1.001 on Steam**. Rotate the camera, zoom from ground detail to a battlefield overview and watch the light change as the match unfolds. The original game still controls movement, combat, AI, pathfinding and the economy.
+
+**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/latest/download/YR-Live3D-Setup.exe)** · [Release notes and checksums](https://github.com/nanot1m/yr-live3d-releases/releases/latest) · [Watch a six-second destruction demo](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.1.0/Live3D-Destruction.mp4)
+
+| Tesla reactor | Winter patrol |
+| --- | --- |
+| ![A Soviet reactor lit by electrical arcs](images/dx12-reactor.webp) | ![Infantry and dogs crossing the snow](images/dx12-patrol.webp) |
+
+## Before installing
+
+- Have **Windows x64**, a DirectX 12 graphics card with current drivers and about 10 GB of free space for the separate game copy, cache and updates.
+- Install Command & Conquer Red Alert II with Yuri’s Revenge in Steam. Run Yuri’s Revenge once, then close it and leave Steam running.
+- Use this build for **offline single-player**. Launch the original game through Steam for multiplayer.
+
+The installer and mod run natively. No Python, Godot, compiler or separate model download is needed. This repository distributes binaries through GitHub Releases. GitHub’s automatic source archives contain only the public documentation and images.
+
+## Install and play
+
+1. Download `YR-Live3D-Setup.exe` above. This early build is unsigned. To check the download, compare the output of `Get-FileHash .\YR-Live3D-Setup.exe -Algorithm SHA256` in PowerShell with `SHA256SUMS.txt` from the same release.
+2. Run the installer and check the detected Steam folder. Setup verifies the supported game executables and creates a separate copy in `%LOCALAPPDATA%\YR Live 3D`. The game files come from your own Steam library. Setup leaves that library unchanged.
+3. Launch **Yuri's Revenge Live 3D** from the desktop or open `Live3D.exe` in the installation folder. Choose **Single Player → Skirmish**. The original main menu and sidebar remain in use. The 3D view starts when a map loads.
+
+If Steam detection fails, browse to the folder containing `gamemd.exe`. You can also specify both paths in PowerShell.
+
+```powershell
+.\YR-Live3D-Setup.exe /steam "D:\SteamLibrary\steamapps\common\Command & Conquer Red Alert II" /dir "D:\Games\YR Live 3D"
+```
+
+Choose an empty destination outside Steam. For unattended installs, `/quiet` skips confirmation and launch prompts and `/nolink` skips the desktop shortcut.
+
+## Camera and display
+
+| Action | Control |
+| --- | --- |
+| Zoom | Mouse wheel |
+| Pan | Right mouse drag |
+| Rotate | Middle mouse drag |
+| Reset | Home |
+
+Use **Options → Display** for output resolution, window mode, anti-aliasing, weather and time of day. Leave the game’s internal profile at 1920 × 1080, including on 4K monitors. If performance is low, start with MSAA off or 2×.
+
+## Updates and removal
+
+Close the game. Download the latest installer and run it again with the same destination. It preserves saved games and display settings. `Live3D.exe --updates` opens the latest release page in your browser. You can also subscribe to releases under **Watch → Custom → Releases**.
+
+To uninstall, first back up the `.SAV` files you want from the mod’s `Game` subfolder. Remove the separate Live 3D installation folder and its desktop shortcut. Your Steam installation remains available.
+
+## Troubleshooting
+
+- **Unsupported build** — Verify the installed files in Steam, run Yuri’s Revenge once and close all game instances before retrying.
+- **No 3D battlefield** — Launch through the mod shortcut, start an offline match and check the internal resolution in `Game\RA2MD.ini`. Some extra HUD labels are currently in Russian.
+- **Report a problem** — [Open an issue](https://github.com/nanot1m/yr-live3d-releases/issues) with the release version, map, GPU, Windows version and steps to reproduce. Review any excerpts from `Live3D.log` and `DX12.log` for personal details before sharing. Please keep game files and private saves out of public reports.
+
+Live 3D reads the local offline game state to draw the battlefield. This fan project is independent of Electronic Arts. The original game, music and movies are not included. See `Credits.txt` and `LICENSE.cnc-ddraw` in the installation folder for third-party credits and licenses.
