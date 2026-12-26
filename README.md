@@ -1,14 +1,14 @@
-# Iron Tempest · v0.4.3 public beta
+# Iron Tempest · v0.4.4 public beta
 
 **EA has not endorsed and does not support this product.**
 
 A free, unofficial 3D graphics mod for **Yuri’s Revenge 1.001 on Steam**. Rotate the camera, zoom from ground detail to a battlefield overview and watch the light change as the match unfolds. The original game still controls movement, combat, AI, pathfinding and the economy.
 
-**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.3/Iron-Tempest-Setup.exe)** · [Release notes and checksum](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.4.3) · [Black Eagles · v0.4.2 preview](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.2/Iron-Tempest-Black-Eagles-Mobile.mp4)
+**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.4/Iron-Tempest-Setup.exe)** · [Release notes and checksum](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.4.4) · [Black Eagles · v0.4.2 preview](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.2/Iron-Tempest-Black-Eagles-Mobile.mp4)
 
 **Updating from Iron Tempest or Live 3D?** Close the game and run the new installer over your existing mod folder to keep saves and settings.
 
-**New in v0.4.3** · Smoother wide views, more reliable Kirov bomb impacts, animated cranes and bunker walls, and better tracks at road edges. Single-player speed is capped at 5. Occasional frame-time spikes and a brief pause near match end are still under investigation.
+**New in v0.4.4** · Tanya and Navy SEALs swim, Yuri’s Gatling weapons spin up as they fire, and road markings follow hills more closely. The Guardian GI has a new kit. Campaign objectives are available in English and Russian. Occasional frame-time spikes are still under investigation.
 
 | Tesla reactor | Winter patrol |
 | --- | --- |
@@ -38,7 +38,7 @@ Choose an empty destination outside Steam. For unattended installs, `/quiet` ski
 
 ## Check a different edition
 
-**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.4.3.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
+**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.4.4.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
 
 1. Open Setup. If needed, use **Choose a different game folder** and select the directory containing `gamemd.exe`.
 2. Expand **Review diagnostics** to see the result and any missing files. Choose **Compatibility report** to save a text file without installing or launching the game. Unverified builds only have diagnostic and folder selection options.
@@ -62,6 +62,8 @@ Setup exits with code `0` for a supported build, `3` for diagnostic only, `2` fo
 | Pan | Right mouse drag |
 | Rotate | Middle mouse drag |
 | Reset | Home |
+| Fold or expand campaign objectives | Ctrl+O |
+| Switch objective language | Ctrl+Shift+O |
 
 Use **Options → Display** for output resolution, window mode, anti-aliasing, weather and time of day. Leave the game’s internal profile at 1920 × 1080, including on 4K monitors. The Low preset disables weather and MSAA. Medium enables automatic weather. High adds 2× MSAA and Ultra uses 4×. Select **Apply → Keep** within 15 seconds. The extra HUD labels default to English. For Russian, set `$env:YR_LANGUAGE='ru'` before launching from PowerShell.
 
