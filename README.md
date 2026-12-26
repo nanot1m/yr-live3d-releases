@@ -1,14 +1,14 @@
-# Iron Tempest · v0.4.1 public beta
+# Iron Tempest · v0.4.2 public beta
 
 **EA has not endorsed and does not support this product.**
 
 A free, unofficial 3D graphics mod for **Yuri’s Revenge 1.001 on Steam**. Rotate the camera, zoom from ground detail to a battlefield overview and watch the light change as the match unfolds. The original game still controls movement, combat, AI, pathfinding and the economy.
 
-**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.1/Iron-Tempest-Setup.exe)** · [Release notes and checksum](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.4.1) · [Watch the v0.3.0 DX12 preview](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.3.0/Live3D-030.mp4)
+**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.2/Iron-Tempest-Setup.exe)** · [Release notes and checksum](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.4.2) · [Black Eagles · 40-second preview](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.2/Iron-Tempest-Black-Eagles-Mobile.mp4)
 
-**Live 3D is now Iron Tempest.** Run the new installer over your existing mod folder to keep saves and settings. The desktop shortcut has a new icon. The launcher filename and the default installation folder stay the same.
+**Updating from Iron Tempest or Live 3D?** Close the game and run the new installer over your existing mod folder to keep saves and settings.
 
-**New in v0.4.1** · Get immediate click feedback and clearer attack and escort markers. Mind control now shows a persistent ring and a link to the controller. This build also fixes missing supply crates, airborne Rocketeer insignia and several impact effects on trees and structures.
+**New in v0.4.2** · Fighters bank, roll and leave a separate trail behind each engine. This update also smooths the nuclear missile lift and silo doors, gives Kirovs their own rotating bombs and improves psychic infantry models and casting animations.
 
 | Tesla reactor | Winter patrol |
 | --- | --- |
@@ -38,7 +38,7 @@ Choose an empty destination outside Steam. For unattended installs, `/quiet` ski
 
 ## Check a different edition
 
-**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.4.1.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
+**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.4.2.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
 
 1. Open Setup. If needed, use **Choose a different game folder** and select the directory containing `gamemd.exe`.
 2. Expand **Review diagnostics** to see the result and any missing files. Choose **Compatibility report** to save a text file without installing or launching the game. Unverified builds only have diagnostic and folder selection options.
