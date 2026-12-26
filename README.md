@@ -1,12 +1,14 @@
-# Live 3D · v0.4.0 public beta
+# Iron Tempest · v0.4.1 public beta
 
 **EA has not endorsed and does not support this product.**
 
 A free, unofficial 3D graphics mod for **Yuri’s Revenge 1.001 on Steam**. Rotate the camera, zoom from ground detail to a battlefield overview and watch the light change as the match unfolds. The original game still controls movement, combat, AI, pathfinding and the economy.
 
-**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.0/YR-Live3D-Setup.exe)** · [Release notes and checksum](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.4.0) · [Watch the v0.3.0 DX12 preview](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.3.0/Live3D-030.mp4)
+**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.1/Iron-Tempest-Setup.exe)** · [Release notes and checksum](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.4.1) · [Watch the v0.3.0 DX12 preview](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.3.0/Live3D-030.mp4)
 
-**New in v0.4.0** · Winter maps keep their snow cover, both factions use animated dogs built into the renderer, and grass bends under vehicles and nearby blasts. Bridges show progressive damage and repair. Chrono Legionnaires and Mirage Tanks have updated combat effects.
+**Live 3D is now Iron Tempest.** Run the new installer over your existing mod folder to keep saves and settings. The desktop shortcut has a new icon. The launcher filename and the default installation folder stay the same.
+
+**New in v0.4.1** · Get immediate click feedback and clearer attack and escort markers. Mind control now shows a persistent ring and a link to the controller. This build also fixes missing supply crates, airborne Rocketeer insignia and several impact effects on trees and structures.
 
 | Tesla reactor | Winter patrol |
 | --- | --- |
@@ -22,21 +24,21 @@ The installer and mod run natively. No Python, Godot, compiler or separate model
 
 ## Install and play
 
-1. Download `YR-Live3D-Setup.exe` above. This early build is unsigned. To check the download, compare the output of `Get-FileHash .\YR-Live3D-Setup.exe -Algorithm SHA256` in PowerShell with `SHA256SUMS.txt` from the same release.
+1. Download `Iron-Tempest-Setup.exe` above. This early build is unsigned. To check the download, compare the output of `Get-FileHash .\Iron-Tempest-Setup.exe -Algorithm SHA256` in PowerShell with `SHA256SUMS.txt` from the same release.
 2. Run the installer and check the detected Steam folder. Setup verifies the supported game executables and creates a separate copy in `%LOCALAPPDATA%\YR Live 3D`. The game files come from your own Steam library. Setup leaves that library unchanged.
-3. Launch **Yuri's Revenge Live 3D** from the desktop or open `Live3D.exe` in the installation folder. Choose **Single Player → Skirmish** or start a campaign. Only the opening of each campaign has been tested. The original main menu and sidebar remain in use. The 3D view starts when a map loads.
+3. Launch **Iron Tempest** from the desktop or open `Live3D.exe` in the installation folder. Choose **Single Player → Skirmish** or start a campaign. Only the opening of each campaign has been tested. The original main menu and sidebar remain in use. The 3D view starts when a map loads.
 
 If Steam detection fails, select the folder containing `gamemd.exe`. The older `/steam` flag is still accepted as an alias for `/game`. You can also specify both paths in PowerShell.
 
 ```powershell
-.\YR-Live3D-Setup.exe /game "D:\SteamLibrary\steamapps\common\Command & Conquer Red Alert II" /dir "D:\Games\YR Live 3D"
+.\Iron-Tempest-Setup.exe /game "D:\SteamLibrary\steamapps\common\Command & Conquer Red Alert II" /dir "D:\Games\YR Live 3D"
 ```
 
 Choose an empty destination outside Steam. For unattended installs, `/quiet` skips confirmation and launch prompts and `/nolink` skips the desktop shortcut.
 
 ## Check a different edition
 
-**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.4.0.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
+**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.4.1.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
 
 1. Open Setup. If needed, use **Choose a different game folder** and select the directory containing `gamemd.exe`.
 2. Expand **Review diagnostics** to see the result and any missing files. Choose **Compatibility report** to save a text file without installing or launching the game. Unverified builds only have diagnostic and folder selection options.
@@ -47,10 +49,10 @@ Reports contain the result, build hints, known executable names, versions, sizes
 To check a folder from PowerShell, use the following command. Omit `/report` for the default location or choose a **new** .txt file outside the game folder.
 
 ```powershell
-.\YR-Live3D-Setup.exe /quiet /diagnose /game "D:\Games\RA2" /report "$env:TEMP\yr-compatibility.txt"
+.\Iron-Tempest-Setup.exe /quiet /diagnose /game "D:\Games\RA2" /report "$env:TEMP\yr-compatibility.txt"
 ```
 
-Setup exits with code `0` for a supported build, `3` for diagnostic only, `2` for an error and `1` for cancellation. To check the mod’s installed copy, run `.\Live3D.exe --diagnose` in the Live 3D installation folder.
+Setup exits with code `0` for a supported build, `3` for diagnostic only, `2` for an error and `1` for cancellation. To check the mod’s installed copy, run `.\Live3D.exe --diagnose` in the Iron Tempest installation folder.
 
 ## Camera and display
 
@@ -67,17 +69,17 @@ Use **Options → Display** for output resolution, window mode, anti-aliasing, w
 
 Close the game. Download the installer for the desired version and run it again with the same destination. It preserves saved games and display settings. `Live3D.exe --updates` opens the latest release page in your browser. You can also subscribe to releases under **Watch → Custom → Releases**.
 
-To uninstall, first back up the `.SAV` files you want from the mod’s `Game` subfolder. Remove the separate Live 3D installation folder and its desktop shortcut. Your Steam installation remains available.
+To uninstall, first back up the `.SAV` files you want from the mod’s `Game` subfolder. Remove the separate Iron Tempest installation folder and its desktop shortcut. Your Steam installation remains available.
 
 ## Troubleshooting
 
 - **Test startup without opening the game** — Run `.\Live3D.exe --check` from the installation folder with the game closed. Look for `PASS` in `startup-check.log`. This checks the native reader, model index and renderer interface.
 
-- **Check installed files** — Open the same version of Setup and select **Verify installed files**. For unattended checks use `/quiet /verify /dir "D:\Games\Live3D"` with your actual folder. Exit code 4 means files are missing, different or unreadable. Use **Install or update Live 3D** to repair them. Code 2 means the check could not complete.
+- **Check installed files** — Open the same version of Setup and select **Verify installed files**. For unattended checks use `/quiet /verify /dir "D:\Games\Live3D"` with your actual folder. Exit code 4 means files are missing, different or unreadable. Use **Install or update Iron Tempest** to repair them. Code 2 means the check could not complete.
 - **Startup errors** — Check for a local `Live3D-fault-*.txt` file in the mod folder. It records the error code, stage and last tick when available. No reports are sent automatically. If Windows short paths are unavailable, try a short destination with only English letters such as `D:\Games\Live3D`.
 
 - **Unsupported Steam build** — Verify the installed files in Steam, run Yuri’s Revenge once and close all game instances before retrying.
 - **No 3D battlefield** — Launch through the mod shortcut, start an offline match and check the internal resolution in `Game\RA2MD.ini`.
 - **Report a problem** — [Open an issue](https://github.com/nanot1m/yr-live3d-releases/issues) with the release version, map, GPU, Windows version and steps to reproduce. Review any excerpts from `Live3D.log` and `DX12.log` for personal details before sharing. Please keep game files and private saves out of public reports.
 
-Live 3D reads the local offline game state to draw the battlefield. This fan project is independent of Electronic Arts. The original game, music and movies are not included. See `Credits.txt` and `LICENSE.cnc-ddraw` in the installation folder for third-party credits and licenses.
+Iron Tempest reads the local offline game state to draw the battlefield. This fan project is independent of Electronic Arts. The original game, music and movies are not included. See `Credits.txt` and `LICENSE.cnc-ddraw` in the installation folder for third-party credits and licenses.
