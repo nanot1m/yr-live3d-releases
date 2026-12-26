@@ -14,7 +14,13 @@ A free, unofficial 3D graphics mod for **Yuri’s Revenge 1.001 on Steam**. Rota
 | --- | --- |
 | ![A Soviet reactor lit by electrical arcs](images/dx12-reactor.webp) | ![Infantry and dogs crossing the snow](images/dx12-patrol.webp) |
 
-## Before installing
+## Linux with Proton 10
+
+[Download the launcher](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.4/Iron-Tempest-Proton-10.tar.gz) · [Launcher SHA-256](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.4/Iron-Tempest-Proton-10.tar.gz.sha256) · [Linux installation and Steam shortcut guide](https://github.com/nanot1m/yr-live3d-releases/blob/main/linux.md)
+
+The launcher can reuse an existing prefix. For a new installation, download the Windows installer too. A community tester confirmed that the game runs on stock Proton 10. The launcher itself has only been tested with simulated Steam and Proton commands.
+
+## Before installing on Windows
 
 - Have **Windows x64**, a DirectX 12 graphics card with current drivers and about 10 GB of free space for the separate game copy, cache and updates.
 - Install Command & Conquer Red Alert II with Yuri’s Revenge in Steam. Run Yuri’s Revenge once, then close it and leave Steam running.
