@@ -1,12 +1,12 @@
 # Iron Tempest on Linux with Proton 10
 
-A community test of v0.4.4 passed `Live3D.exe --check` and displayed fresh DX12 frames in a clean stock Proton 10 prefix. The test used the Windows installer with no JSON or compression shims. This Bash launcher is new. Its command handoff has been tested with stand-ins for Steam Linux Runtime and Proton. A live Linux test of the launcher is still pending.
+A community test of v0.4.4 passed `Live3D.exe --check` and displayed fresh DX12 frames in a clean stock Proton 10 prefix. The test used the Windows installer with no JSON or compression shims. Its command handoff has been tested with stand-ins for Steam Linux Runtime and Proton. A live Linux test of the launcher is still pending.
 
 Use desktop Steam with Proton 10 and Steam Linux Runtime 3.0 (sniper) installed. Keep Steam running. Install the Steam edition of Yuri’s Revenge 1.001, start it once and close the game. Allow about 10 GB of free space for the separate copy and cache. This beta is for offline single-player. Flatpak permissions and Steam Deck gaming mode have not been tested.
 
 ## Download and verify
 
-Download the [Linux launcher](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.5/Iron-Tempest-Proton-10.tar.gz) and [launcher checksum](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.5/Iron-Tempest-Proton-10.tar.gz.sha256) into the same folder. For a fresh install, also download [Windows Setup](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.5/Iron-Tempest-Setup.exe) and [its checksum](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.5/SHA256SUMS.txt) there. The launcher runs the Windows mod through Proton.
+Download the [Linux launcher](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.6/Iron-Tempest-Proton-10.tar.gz) and [launcher checksum](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.6/Iron-Tempest-Proton-10.tar.gz.sha256) into the same folder. For a fresh install, also download [Windows Setup](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.6/Iron-Tempest-Setup.exe) and [its checksum](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.6/SHA256SUMS.txt) there. The launcher runs the Windows mod through Proton.
 
 Open a terminal in the download folder. Verify the archive before extracting it. Stop if the checksum fails.
 
