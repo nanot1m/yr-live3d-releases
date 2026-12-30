@@ -1,14 +1,14 @@
-# Iron Tempest · v0.4.11 public beta
+# Iron Tempest · v0.4.12 public beta
 
 **EA has not endorsed and does not support this product.**
 
 A free, unofficial 3D graphics mod for **Yuri’s Revenge 1.001 on Steam**. Rotate the camera, zoom from ground detail to a battlefield overview and watch the light change as the match unfolds. The original game still controls movement, combat, AI, pathfinding and the economy.
 
-**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.11/Iron-Tempest-Setup.exe)** · [Release notes and checksum](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.4.11) · [Explosion comparison · 1080p60](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.11/Iron-Tempest-Preview.mp4)
+**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.12/Iron-Tempest-Setup.exe)** · [Release notes and checksum](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.4.12) · [Soviet armour · 1080p60](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.12/Iron-Tempest-Preview.mp4)
 
 **Updating from Iron Tempest or Live 3D?** Close the game and run the new installer over your existing mod folder to keep saves and settings.
 
-**New in v0.4.11** · [Compare the explosion effects](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.11/Iron-Tempest-Preview.mp4). Fireballs cool into rolling smoke that drifts with the wind. Larger blasts leave longer trails of smoke. This update also revises missile flight and impacts and keeps swimming dolphins below the surface.
+**New in v0.4.12** · [Watch the Apocalypse engage a Harrier](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.12/Iron-Tempest-Preview.mp4). The Apocalypse now has a lower turret, four independent track sections and angled missile pods. This build also updates the War Miner, Rhino, Flak Track, Terror Drone, V3 launcher and Tesla Tank.
 
 | Tesla reactor | Winter patrol |
 | --- | --- |
@@ -16,7 +16,7 @@ A free, unofficial 3D graphics mod for **Yuri’s Revenge 1.001 on Steam**. Rota
 
 ## Linux with Proton 10
 
-[Download the launcher](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.11/Iron-Tempest-Proton-10.tar.gz) · [Launcher SHA-256](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.11/Iron-Tempest-Proton-10.tar.gz.sha256) · [Linux installation and Steam shortcut guide](https://github.com/nanot1m/yr-live3d-releases/blob/main/linux.md)
+[Download the launcher](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.12/Iron-Tempest-Proton-10.tar.gz) · [Launcher SHA-256](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.12/Iron-Tempest-Proton-10.tar.gz.sha256) · [Linux installation and Steam shortcut guide](https://github.com/nanot1m/yr-live3d-releases/blob/main/linux.md)
 
 The launcher can reuse an existing prefix. For a new installation, download the Windows installer too. A community tester confirmed v0.4.4 on stock Proton 10. The new build has not yet been verified on Linux. The launcher itself has only been tested with simulated Steam and Proton commands.
 
@@ -44,7 +44,7 @@ Choose an empty destination outside Steam. For unattended installs, `/quiet` ski
 
 ## Check a different edition
 
-**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.4.11.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
+**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.4.12.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
 
 1. Open Setup. If needed, use **Choose a different game folder** and select the directory containing `gamemd.exe`.
 2. Expand **Review diagnostics** to see the result and any missing files. Choose **Compatibility report** to save a text file without installing or launching the game. Unverified builds only have diagnostic and folder selection options.
