@@ -6,7 +6,7 @@ Use desktop Steam with Proton 10 and Steam Linux Runtime 3.0 (sniper) installed.
 
 ## Download and verify
 
-Download the [Linux launcher](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.14/Iron-Tempest-Proton-10.tar.gz) and [launcher checksum](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.14/Iron-Tempest-Proton-10.tar.gz.sha256) into the same folder. For a fresh install, also download [Windows Setup](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.14/Iron-Tempest-Setup.exe) and [its checksum](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.14/SHA256SUMS.txt) there. The launcher runs the Windows mod through Proton.
+Download the [Linux launcher](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.15/Iron-Tempest-Proton-10.tar.gz) and [launcher checksum](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.15/Iron-Tempest-Proton-10.tar.gz.sha256) into the same folder. For a fresh install, also download [Windows Setup](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.15/Iron-Tempest-Setup.exe) and [its checksum](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.15/SHA256SUMS.txt) there. The launcher runs the Windows mod through Proton.
 
 Open a terminal in the download folder. Verify the archive before extracting it. Stop if the checksum fails.
 
