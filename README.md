@@ -90,4 +90,6 @@ To uninstall, first back up the `.SAV` files you want from the mod’s `Game` su
 - **No 3D battlefield** — Launch through the mod shortcut, start an offline match and check the internal resolution in `Game\RA2MD.ini`.
 - **Report a problem** — [Open an issue](https://github.com/nanot1m/yr-live3d-releases/issues) with the release version, map, GPU, Windows version and steps to reproduce. Review any excerpts from `Live3D.log` and `DX12.log` for personal details before sharing. Please keep game files and private saves out of public reports.
 
+[Support @nanot1m’s open source work on GitHub Sponsors](https://github.com/sponsors/nanot1m)
+
 Iron Tempest reads the local offline game state to draw the battlefield. This fan project is independent of Electronic Arts. The original game, music and movies are not included. See `Credits.txt` and `LICENSE.cnc-ddraw` in the installation folder for third-party credits and licenses.
