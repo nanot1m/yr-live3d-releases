@@ -1,14 +1,14 @@
-# Iron Tempest · v0.4.16 public beta
+# Iron Tempest · v0.4.17 public beta
 
 **EA has not endorsed and does not support this product.**
 
 A free, unofficial 3D graphics mod for **Yuri’s Revenge 1.001 on Steam**. Rotate the camera, zoom from ground detail to a battlefield overview and watch the light change as the match unfolds. The original game still controls movement, combat, AI, pathfinding and the economy.
 
-**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.16/Iron-Tempest-Setup.exe)** · [Release notes and checksum](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.4.16) · [Yuri Prime · DX12 video](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.16/Iron-Tempest-Yuri-Prime.mp4)
+**[Download the Windows installer](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.17/Iron-Tempest-Setup.exe)** · [Release notes and checksum](https://github.com/nanot1m/yr-live3d-releases/releases/tag/v0.4.17) · [Tesla Trooper · DX12 video](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.17/Iron-Tempest-Tesla-Trooper.mp4)
 
 **Updating from Iron Tempest or Live 3D?** Close the game and run the new installer over your existing mod folder to keep saves and settings.
 
-**New in v0.4.16** · Seven reworked infantry units for Yuri. Zoom in to see Yuri Prime cast from his hover platform, the Clone levitate, and the Slave dig with a two-handed shovel grip. At close range, exposed faces have a rectangular mosaic.
+**New in v0.4.17** · Reworked Soviet infantry, distinct Engineers for all three factions and detailed Slave Miner tracks that stay visible after deployment. This release also fixes a crash when placing Yuri’s Gattling Cannon.
 
 | Tesla reactor | Winter patrol |
 | --- | --- |
@@ -16,7 +16,7 @@ A free, unofficial 3D graphics mod for **Yuri’s Revenge 1.001 on Steam**. Rota
 
 ## Linux with Proton 10
 
-[Download the launcher](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.16/Iron-Tempest-Proton-10.tar.gz) · [Launcher SHA-256](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.16/Iron-Tempest-Proton-10.tar.gz.sha256) · [Linux installation and Steam shortcut guide](https://github.com/nanot1m/yr-live3d-releases/blob/main/linux.md)
+[Download the launcher](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.17/Iron-Tempest-Proton-10.tar.gz) · [Launcher SHA-256](https://github.com/nanot1m/yr-live3d-releases/releases/download/v0.4.17/Iron-Tempest-Proton-10.tar.gz.sha256) · [Linux installation and Steam shortcut guide](https://github.com/nanot1m/yr-live3d-releases/blob/main/linux.md)
 
 The launcher can reuse an existing prefix. For a new installation, download the Windows installer too. A community tester confirmed v0.4.4 on stock Proton 10. The new build has not yet been verified on Linux. The launcher itself has only been tested with simulated Steam and Proton commands.
 
@@ -44,7 +44,7 @@ Choose an empty destination outside Steam. For unattended installs, `/quiet` ski
 
 ## Check a different edition
 
-**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.4.16.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
+**Steam Yuri’s Revenge 1.001 is the only verified playable profile in v0.4.17.** Setup searches Steam libraries and common EA app, Origin and Westwood locations. It also checks for CnCNet files in the selected folder. These clues help identify an installation. A folder name or a matching version number alone cannot enable play.
 
 1. Open Setup. If needed, use **Choose a different game folder** and select the directory containing `gamemd.exe`.
 2. Expand **Review diagnostics** to see the result and any missing files. Choose **Compatibility report** to save a text file without installing or launching the game. Unverified builds only have diagnostic and folder selection options.
